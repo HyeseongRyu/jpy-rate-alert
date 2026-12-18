@@ -1,10 +1,10 @@
 {
   "lastRate100": 832,
-  "lastCheckedAt": "2026-12-18T14:37:14.920Z",
+  "lastCheckedAt": "2026-12-18T19:26:33.617Z",
   "peakRate100": 835,
   "troughRate100": 832,
-  "dailyDate": "2026-12-18",
-  "dailyHigh100": 835,
+  "dailyDate": "2026-12-19",
+  "dailyHigh100": 832,
   "dailyLow100": 832,
   "dropThresholdPercent": 0.5,
   "riseThresholdPercent": 0.5
